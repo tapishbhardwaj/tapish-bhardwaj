@@ -1,4 +1,4 @@
-# tapish-bhardwaj
+# tapishbhardwaj
 
 # Hi, I'm Tapish Bhardwaj 👋
 
